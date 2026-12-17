@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OH-GY — 誰かのための道具</title>
-<meta name="description" content="OH-GY (オーギィ) は個人開発の屋号です。競わない学習アプリ「みんスタ」, PDFに画像を貼る「PetaDF」, バイトの給料を記録する「LogPay」を作っています。">
+<meta name="description" content="OH-GY (オーギィ) は個人開発の屋号です。競わない学習アプリ「みんスタ」, PDFに画像を貼る「PetaDF」, バイトの給料を記録する「LogPay」, シフト表を自動で組む「わりふり」を作っています。">
 <link rel="canonical" href="https://oh-gy.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OH-GY">
 <meta property="og:url" content="https://oh-gy.com/">
 <meta property="og:title" content="OH-GY — 誰かのための道具">
-<meta property="og:description" content="競わない学習アプリ「みんスタ」, PDFに画像を貼る「PetaDF」, バイトの給料を記録する「LogPay」。個人で作っています。">
+<meta property="og:description" content="競わない学習アプリ「みんスタ」, PDFに画像を貼る「PetaDF」, バイトの給料を記録する「LogPay」, シフト表を自動で組む「わりふり」。個人で作っています。">
 <meta property="og:image" content="https://oh-gy.com/mon-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -83,6 +83,21 @@
       "description": "バイトの勤務を記録して, 次の給料日にもらう額を出します。記録は端末の外に出ません。",
       "author": { "@id": "https://oh-gy.com/#org" },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "わりふり",
+      "url": "https://warifuri.oh-gy.com/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ja",
+      "description": "休み希望と決まりを守って, お店や施設のシフト表を自動で組みます。名簿は端末の外に出ません。",
+      "author": { "@id": "https://oh-gy.com/#org" },
+      "offers": [
+        { "@type": "Offer", "name": "無料版", "price": "0", "priceCurrency": "JPY", "url": "https://warifuri.oh-gy.com/" },
+        { "@type": "Offer", "name": "個人・団体版", "price": "980", "priceCurrency": "JPY", "url": "https://oh-gy.booth.pm/items/9410816" },
+        { "@type": "Offer", "name": "事業者版", "price": "4980", "priceCurrency": "JPY", "url": "https://oh-gy.booth.pm/items/9410816" }
+      ]
     }
   ]
 }
@@ -133,6 +148,15 @@
         <h3>LogPay</h3>
         <p>バイトの勤務を記録して, 次の給料日にもらう額を出します。記録は端末の外に出ません。</p>
         <span class="meta">logpay.oh-gy.com</span>
+      </a>
+
+      <a class="entry" href="https://warifuri.oh-gy.com/">
+        <span class="shot"><img src="images/warifuri.png"
+             alt="わりふりの画面。1月のシフトが早番と遅番の2つの枠で日付ごとに並び, 右にひとりずつの入った回数が正の字で出ている。"
+             width="1280" height="800" loading="lazy" decoding="async"></span>
+        <h3>わりふり</h3>
+        <p>休み希望と決まりを守って, お店や施設のシフト表を自動で組みます。名簿は端末の外に出ません。</p>
+        <span class="meta">warifuri.oh-gy.com</span>
       </a>
 
     </div>
